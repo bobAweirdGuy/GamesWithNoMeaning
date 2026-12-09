@@ -1,0 +1,11 @@
+body {
+  background-color: #222222; /* Dark gray background */
+  color: white;              /* White text */
+  font-family: Arial, sans-serif;
+  text-align: center;        /* Centers everything */
+  padding-top: 50px;
+}
+
+h1 {
+  color: #00ffcc;            /* Bright teal title */
+}
